@@ -1,0 +1,26 @@
+# Block Forge
+
+> Block Forge is a relaxing block puzzle with juicy combos. Fill a row or a column to clear it. No timer, no pressure, just one more piece.
+
+Made by PocketForge Studio. Google Play: https://play.google.com/store/apps/details?id=com.pocketforge.blockforge
+
+## Features
+- One-finger play: Drag a piece onto the 8x8 board. That is all there is to learn.
+- Combos up to x8: Chain clears for GOOD, EXCELLENT and AMAZING, with all-clear bonuses on top.
+- Three themes: Night Candy, Sunset and Ocean.
+- Plays offline: No Wi-Fi needed, and the download is under 6 MB.
+
+## Questions
+- Is Block Forge free? Yes. Block Forge is free to play, and it shows ads.
+- How do I play Block Forge? Drag block pieces onto the 8x8 board. Fill a row or a column to clear it, and chain clears to build combos of up to x8.
+- Is there a timer? No. There is no timer and no pressure, and you can undo a tricky move.
+- Can I play offline? Yes. No Wi-Fi is needed, and the download is under 6 MB.
+
+## Pages
+- [Privacy policy](https://balkrishnagames.github.io/Block_puzzle/privacy-policy.html)
+- [Terms](https://balkrishnagames.github.io/Block_puzzle/terms.html)
+- [Account deletion](https://balkrishnagames.github.io/Block_puzzle/account-deletion.html)
+
+## More
+- [All games and apps by Balkrishna Games](https://balkrishnagames.github.io/)
+- Contact: balkrishnagames@gmail.com
