@@ -1,72 +1,34 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>BlockForge — Block Puzzle</title>
-<meta name="description" content="Drag. Fit. Clear! The relaxing block puzzle with juicy combos. No timer, endless fun.">
-<link rel="icon" href="assets/icon.png">
-<link rel="stylesheet" href="style.css">
+<meta content="Drag. Fit. Clear! The relaxing block puzzle with juicy combos. No timer, endless fun." name="description"/>
+<meta name="theme-color" content="#1c2b4a">
+<link rel="icon" href="assets/app.png" type="image/png">
+<link rel="preload" href="assets/fonts/bricolage.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/studio.css">
+<style>:root{--app:#ff5f6d;--deep:#1c2b4a;--soft:#ffe9eb}</style>
 </head>
-<body>
-<div class="wrap">
-  <header class="site">
-    <img src="assets/icon.png" alt="BlockForge icon">
-    <div>
-      <h1>BlockForge</h1>
-      <nav class="site">
-        <a href="index.html">Home</a>
-        <a href="privacy-policy.html">Privacy Policy</a>
-        <a href="terms.html">Terms &amp; Conditions</a>
-        <a href="account-deletion.html">Account &amp; Data Deletion</a>
-      </nav>
-    </div>
-  </header>
-
-  <section class="hero">
-    <img class="icon" src="assets/icon.png" alt="BlockForge app icon">
-    <p class="tagline">Drag. Fit. Clear! The relaxing block puzzle with juicy combos.<br>No timer, endless fun.</p>
-    <div class="badges">
-      <a href="https://play.google.com/store/apps/details?id=com.pocketforge.blockforge">Get it on Google Play</a>
-    </div>
-    <div><img class="screenshot" src="assets/screenshot-1.png" alt="BlockForge gameplay screenshot"></div>
-  </section>
-
-  <h2>About</h2>
-  <p>
-    Love block puzzles? Meet BlockForge — the endlessly satisfying puzzle game that's easy to learn
-    and impossible to put down! Drag block pieces onto the 8×8 board. Fill a row or column to clear it.
-    Chain clears to build combos — GOOD! EXCELLENT! AMAZING! — and beat your best score. No timer.
-    No pressure. Just you, the board, and one more piece.
-  </p>
-  <ul>
-    <li>★ Simple &amp; relaxing — one-finger drag-and-drop controls</li>
-    <li>★ Endless — every game is different; no two boards are alike</li>
-    <li>★ Juicy combos — streak multipliers up to ×8, all-clear bonuses, praise celebrations</li>
-    <li>★ 3 gorgeous themes — Night Candy, Sunset, Ocean</li>
-    <li>★ Smart rescue — continue after game over, undo tricky moves</li>
-    <li>★ Offline — play anywhere, no wifi needed</li>
-    <li>★ Share with family &amp; friends, and discover our other free games</li>
-  </ul>
-
-  <h2>More from us</h2>
-  <ul>
-    <li><strong>Puzzle Games</strong> — <a href="https://play.google.com/store/apps/details?id=com.balkrishna.sudokumaster">Sudoku (multilingual)</a> · <a href="https://play.google.com/store/apps/details?id=com.balkrishna.wordsearch">Word Search (multilingual)</a> · <a href="https://play.google.com/store/apps/details?id=com.balkrishnaenterprise.game2048">2048</a> · <a href="https://play.google.com/store/apps/details?id=com.pocketforge.blockforge">Block Forge</a> · <a href="https://play.google.com/store/apps/details?id=com.balkrishnaenterprise.arrowescape">Arrow Escape</a> · <a href="https://play.google.com/store/apps/details?id=com.balkrishna.catnook">Cat Nook</a></li>
-    <li><strong>Mind &amp; Reflex</strong> — <a href="https://play.google.com/store/apps/details?id=com.balkrishna.stackblaze">Stack Blaze</a> · <a href="https://play.google.com/store/apps/details?id=com.balkrishna.spindle">Spindle</a></li>
-    <li><strong>Card Games</strong> — <a href="https://play.google.com/store/apps/details?id=com.balkrishna.cards">Balkrishna Cards (3 Patti and more)</a></li>
-    <li><strong>Mindfulness &amp; Notes</strong> — <a href="https://play.google.com/store/apps/details?id=com.anantajapa.app">Ananta Japa</a> · <a href="https://play.google.com/store/apps/details?id=com.balkrishna.stickynoteswidgetpro">Sticky Notes Pro</a></li>
-  </ul>
-
-  <h2>Support</h2>
-  <p>
-    Questions, feedback, or a bug to report? Email
-    <a href="mailto:balkrishnagames@gmail.com">balkrishnagames@gmail.com</a>.
-  </p>
-
-  <footer>
-    BlockForge · PocketForge Studio · <code>com.pocketforge.blockforge</code><br>
-    <a href="privacy-policy.html">Privacy Policy</a> · <a href="terms.html">Terms &amp; Conditions</a> · <a href="account-deletion.html">Account &amp; Data Deletion</a>
-  </footer>
-</div>
+<body class="bg-studio">
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar"><div class="wrap"><a class="brand" href="index.html"><img src="assets/app.png" width="40" height="40" alt="">Block Forge</a><nav aria-label="Block Forge pages"><a href="index.html" aria-current=page>Home</a><a href="privacy-policy.html">Privacy policy</a><a href="terms.html">Terms</a><a href="account-deletion.html">Account deletion</a></nav></div></header>
+<main id="main">
+<section class="hero"><div class="wrap"><div>
+<p class="made">A game by PocketForge Studio</p>
+<h1>Drag. Fit. Clear.</h1><p class="lede">Block Forge is a relaxing block puzzle with juicy combos. Fill a row or a column to clear it. No timer, no pressure, just one more piece.</p>
+<div class="cta"><a class="btn" href="https://play.google.com/store/apps/details?id=com.pocketforge.blockforge"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M5 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 5 3.5z"/></svg>Get it on Google Play</a><span class="note">Free to play</span></div></div>
+<div class="tileboard" aria-hidden="true"><i></i><i></i><i class="s"></i><i></i><i></i><img class="icon" src="assets/app.png" width="256" height="256" alt=""><i></i><i></i><i class="c"></i><i></i><i class="m"></i><i></i><i></i></div></div></section>
+<section class="sec"><div class="wrap"><h2>What you get</h2><ul class="feats"><li><h3>One-finger play</h3><p>Drag a piece onto the 8x8 board. That is all there is to learn.</p></li><li><h3>Combos up to x8</h3><p>Chain clears for GOOD, EXCELLENT and AMAZING, with all-clear bonuses on top.</p></li><li><h3>Three themes</h3><p>Night Candy, Sunset and Ocean.</p></li><li><h3>Plays offline</h3><p>No Wi-Fi needed, and the download is under 6 MB.</p></li></ul></div></section>
+<section class="sec"><div class="wrap"><h2>Privacy and help</h2><p class="intro">How Block Forge handles your data, the terms of use, and how to reach us at <a href="mailto:balkrishnagames@gmail.com">balkrishnagames@gmail.com</a>.</p><ul class="paper-links"><li><a href="privacy-policy.html">Privacy policy</a></li><li><a href="terms.html">Terms</a></li><li><a href="account-deletion.html">Account deletion</a></li></ul></div></section>
+</main>
+<footer class="more"><div class="wrap">
+<h2>More from Balkrishna Games</h2>
+<p>Small games, hard to put down. All free on Google Play. <a href="https://balkrishnagames.github.io/">See every game and app</a>.</p>
+<ul class="apps"><li><a href="https://play.google.com/store/apps/details?id=com.balkrishnaenterprise.doubleorhalf"><img src="https://balkrishnagames.github.io/assets/icons/doubleorhalf.png" width="72" height="72" alt="" loading="lazy">Double or Half</a></li><li><a href="https://play.google.com/store/apps/details?id=com.balkrishnaenterprise.numbersmash"><img src="https://balkrishnagames.github.io/assets/icons/numbersmash.png" width="72" height="72" alt="" loading="lazy">Number Smash</a></li><li><a href="https://play.google.com/store/apps/details?id=com.balkrishna.sudokumaster"><img src="https://balkrishnagames.github.io/assets/icons/sudoku.png" width="72" height="72" alt="" loading="lazy">Sudoku Master</a></li><li><a href="https://play.google.com/store/apps/details?id=com.balkrishna.wordsearch"><img src="https://balkrishnagames.github.io/assets/icons/wordsearch.png" width="72" height="72" alt="" loading="lazy">Word Search</a></li><li><a href="https://play.google.com/store/apps/details?id=com.balkrishnaenterprise.game2048"><img src="https://balkrishnagames.github.io/assets/icons/game2048.png" width="72" height="72" alt="" loading="lazy">2048</a></li><li><a href="https://play.google.com/store/apps/details?id=com.balkrishnaenterprise.arrowescape"><img src="https://balkrishnagames.github.io/assets/icons/arrowescape.png" width="72" height="72" alt="" loading="lazy">Arrow Escape</a></li><li><a href="https://play.google.com/store/apps/details?id=com.balkrishna.catnook"><img src="https://balkrishnagames.github.io/assets/icons/catnook.png" width="72" height="72" alt="" loading="lazy">Cat Nook</a></li><li><a href="https://play.google.com/store/apps/details?id=com.balkrishna.stackblaze"><img src="https://balkrishnagames.github.io/assets/icons/stackblaze.png" width="72" height="72" alt="" loading="lazy">Stack Blaze</a></li><li><a href="https://play.google.com/store/apps/details?id=com.balkrishna.spindle"><img src="https://balkrishnagames.github.io/assets/icons/spindle.png" width="72" height="72" alt="" loading="lazy">Spindle</a></li><li><a href="https://play.google.com/store/apps/details?id=com.balkrishna.cards"><img src="https://balkrishnagames.github.io/assets/icons/cards.png" width="72" height="72" alt="" loading="lazy">Balkrishna Cards</a></li><li><a href="https://play.google.com/store/apps/details?id=com.anantajapa.app"><img src="https://balkrishnagames.github.io/assets/icons/ananta.png" width="72" height="72" alt="" loading="lazy">Ananta Japa</a></li><li><a href="https://play.google.com/store/apps/details?id=com.balkrishna.stickynoteswidgetpro"><img src="https://balkrishnagames.github.io/assets/icons/sticky.png" width="72" height="72" alt="" loading="lazy">Sticky Notes Pro</a></li></ul>
+<p class="roblox"><strong>Also on Roblox</strong> <a href="https://www.roblox.com/games/83681441997079/Double-or-Half-Number-Puzzle-Obby">Double or Half</a> <a href="https://www.roblox.com/games/109945008933275/Number-Smash-Cannon-Puzzle">Number Smash</a></p>
+<div class="legal"><span><span class="tiles" aria-hidden="true"><b></b><b></b><b></b><b></b></span>&copy; 2026 PocketForge Studio</span><a href="mailto:balkrishnagames@gmail.com">balkrishnagames@gmail.com</a><a href="https://balkrishnagames.github.io/">balkrishnagames.github.io</a></div>
+</div></footer>
 </body>
 </html>
